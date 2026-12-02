@@ -1,5 +1,5 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Project Type="Project" LVVersion="27002001">
+<Project Type="Project" LVVersion="27002006">
 	<Property Name="CCSymbols" Type="Str">Debugging,False;</Property>
 	<Property Name="NI.LV.All.SaveVersion" Type="Str">27.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
@@ -707,7 +707,7 @@
 				<Property Name="Destination[1].path" Type="Path">../Built/NI_AB_PROJECTNAME/Applications/data</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_cmdLineArgs" Type="Bool">true</Property>
-				<Property Name="Source[0].itemID" Type="Str">{240FBC31-2C71-4636-8D11-C6ADD64BC518}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{8E9F5CE1-4626-4AC4-8A9C-10964773318A}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/SEECD System Explorer.lvlib/Applications/Call Check and Download Bitfile.vi</Property>
@@ -733,6 +733,7 @@
 				<Property Name="TgtF_productName" Type="Str">Get HW Config</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{6FA1B1EF-49C9-4A5A-9541-8D74861B089D}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">Get HW Config.exe</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 			<Item Name="Check and Download Bitfile" Type="EXE">
 				<Property Name="App_copyErrors" Type="Bool">true</Property>
@@ -760,7 +761,7 @@
 				<Property Name="Destination[1].path" Type="Path">../Built/NI_AB_PROJECTNAME/Applications/data</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_cmdLineArgs" Type="Bool">true</Property>
-				<Property Name="Source[0].itemID" Type="Str">{219CD43D-12C0-4EA1-91F5-8482BD4CFDE5}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{8E9F5CE1-4626-4AC4-8A9C-10964773318A}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/SEECD System Explorer.lvlib/Applications/Check and Download Bitfile.vi</Property>
@@ -780,6 +781,7 @@
 				<Property Name="TgtF_productName" Type="Str">Check and Download Bitfile</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{FB1B58F9-492F-4360-AC80-1B3F757EFB8B}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">Check and Download Bitfile.exe</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 			<Item Name="Revert to Scan Mode" Type="EXE">
 				<Property Name="App_copyErrors" Type="Bool">true</Property>
@@ -807,7 +809,7 @@
 				<Property Name="Destination[1].path" Type="Path">../Built/NI_AB_PROJECTNAME/Applications/data</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_cmdLineArgs" Type="Bool">true</Property>
-				<Property Name="Source[0].itemID" Type="Str">{219CD43D-12C0-4EA1-91F5-8482BD4CFDE5}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{8E9F5CE1-4626-4AC4-8A9C-10964773318A}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/SEECD System Explorer.lvlib/Applications/Revert to Scan Mode.vi</Property>
@@ -827,6 +829,7 @@
 				<Property Name="TgtF_productName" Type="Str">Revert to Scan Mode</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{D92FA3BE-C330-45BD-AE2A-C44646082C01}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">Revert to Scan Mode.exe</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 			<Item Name="Import ESI File" Type="EXE">
 				<Property Name="App_copyErrors" Type="Bool">true</Property>
@@ -854,7 +857,7 @@
 				<Property Name="Destination[1].path" Type="Path">../Built/NI_AB_PROJECTNAME/Applications/data</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_cmdLineArgs" Type="Bool">true</Property>
-				<Property Name="Source[0].itemID" Type="Str">{240FBC31-2C71-4636-8D11-C6ADD64BC518}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{8E9F5CE1-4626-4AC4-8A9C-10964773318A}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/SEECD System Explorer.lvlib/Applications/Import ESI File.vi</Property>
@@ -874,6 +877,7 @@
 				<Property Name="TgtF_productName" Type="Str">Import ESI File</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{F2BBD057-4675-4489-9105-B6C993656E7B}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">Import ESI File.exe</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 			<Item Name="Read Target ESI Files" Type="EXE">
 				<Property Name="App_copyErrors" Type="Bool">true</Property>
@@ -901,7 +905,7 @@
 				<Property Name="Destination[1].path" Type="Path">../Built/NI_AB_PROJECTNAME/Applications/data</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_cmdLineArgs" Type="Bool">true</Property>
-				<Property Name="Source[0].itemID" Type="Str">{33C60133-4B97-40E9-9527-B0001ACCC5CB}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{8E9F5CE1-4626-4AC4-8A9C-10964773318A}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/SEECD System Explorer.lvlib/Applications/Read Target ESI Files.vi</Property>
@@ -921,6 +925,7 @@
 				<Property Name="TgtF_productName" Type="Str">Read Target ESI Files</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{A23D85D5-E34F-4844-A58C-DD5CDAC5E9D3}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">Read Target ESI Files.exe</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 		</Item>
 	</Item>
