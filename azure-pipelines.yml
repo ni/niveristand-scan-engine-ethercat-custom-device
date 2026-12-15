@@ -48,8 +48,6 @@ stages:
       lvVersionsToBuild:
         - version: '2027'
           bitness: '64bit'
-        - version: '2027'
-          bitness: '32bit'
 
       dependencies:
         - source: '\\nirvana\Measurements\VeriStandAddons\netcore\scan_engine_fxp'
@@ -74,73 +72,21 @@ stages:
           buildOperation: 'ExecuteBuildSpec'
           target: 'My Computer'
           buildSpec: 'Configuration Release'
-          exclusions:
-            - version: '2027'
-              bitness: '32bit'
-
-        - projectLocation: 'Custom Device Source\Scan Engine.lvproj'
-          buildOperation: 'ExecuteBuildSpec'
-          target: 'My Computer'
-          buildSpec: 'Revert to Scan Mode'
-          exclusions:
-            - version: '2027'
-              bitness: '64bit'
-
-        - projectLocation: 'Custom Device Source\Scan Engine.lvproj'
-          buildOperation: 'ExecuteBuildSpec'
-          target: 'My Computer'
-          buildSpec: 'Get HW Config'
-          exclusions:
-            - version: '2027'
-              bitness: '64bit'
-
-        - projectLocation: 'Custom Device Source\Scan Engine.lvproj'
-          buildOperation: 'ExecuteBuildSpec'
-          target: 'My Computer'
-          buildSpec: 'Check and Download Bitfile'
-          exclusions:
-            - version: '2027'
-              bitness: '64bit'
-
-        - projectLocation: 'Custom Device Source\Scan Engine.lvproj'
-          buildOperation: 'ExecuteBuildSpec'
-          target: 'My Computer'
-          buildSpec: 'Import ESI File'
-          exclusions:
-            - version: '2027'
-              bitness: '64bit'
-
-        - projectLocation: 'Custom Device Source\Scan Engine.lvproj'
-          buildOperation: 'ExecuteBuildSpec'
-          target: 'My Computer'
-          buildSpec: 'Read Target ESI Files'
-          exclusions:
-            - version: '2027'
-              bitness: '64bit'
 
         - projectLocation: 'Custom Device Source\Scan Engine Linux x64.lvproj'
           buildOperation: 'ExecuteBuildSpec'
           target: 'Linux x64'
           buildSpec: 'Engine Release'
-          exclusions:
-            - version: '2027'
-              bitness: '64bit'
 
         - projectLocation: 'Custom Device Source\Scan Engine.lvproj'
           buildOperation: 'ExecuteBuildSpec'
           target: 'My Computer'
           buildSpec: 'Scripting API'
-          exclusions:
-            - version: '2027'
-              bitness: '32bit'
 
         - projectLocation: 'Scripting Examples\Scan Engine Scripting Examples.lvproj'
           buildOperation: 'ExecuteBuildSpec'
           target: 'My Computer'
           buildSpec: 'Examples'
-          exclusions:
-            - version: '2027'
-              bitness: '32bit'
 
       releaseVersion: '27.0.0'
       buildOutputLocation: 'Built'
