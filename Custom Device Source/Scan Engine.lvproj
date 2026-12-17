@@ -258,13 +258,14 @@
 				<Property Name="Destination[8].preserveHierarchy" Type="Bool">true</Property>
 				<Property Name="Destination[9].destName" Type="Str">Dependencies</Property>
 				<Property Name="Destination[9].path" Type="Path">../Built/NI_AB_PROJECTNAME/Dependencies</Property>
+				<Property Name="Destination[9].preserveHierarchy" Type="Bool">true</Property>
 				<Property Name="DestinationCount" Type="Int">10</Property>
 				<Property Name="Source[0].Container.applyDestination" Type="Bool">true</Property>
 				<Property Name="Source[0].Container.applyProperties" Type="Bool">true</Property>
 				<Property Name="Source[0].Container.applySaveSettings" Type="Bool">true</Property>
 				<Property Name="Source[0].Container.depDestIndex" Type="Int">9</Property>
 				<Property Name="Source[0].destinationIndex" Type="Int">9</Property>
-				<Property Name="Source[0].itemID" Type="Str">{1A957B66-825A-4D9D-8AF4-E07C911D03F1}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{9023ED7F-990C-4488-A13D-6AE835B1EA1C}</Property>
 				<Property Name="Source[0].properties[0].type" Type="Str">Allow debugging</Property>
 				<Property Name="Source[0].properties[0].value" Type="Bool">false</Property>
 				<Property Name="Source[0].properties[1].type" Type="Str">Remove front panel</Property>
