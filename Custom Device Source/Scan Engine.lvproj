@@ -226,6 +226,7 @@
 			<Item Name="Configuration Release" Type="Source Distribution">
 				<Property Name="Bld_buildCacheID" Type="Str">{9151D68D-479A-4161-8FE4-62BFB773C952}</Property>
 				<Property Name="Bld_buildSpecName" Type="Str">Configuration Release</Property>
+				<Property Name="Bld_excludeDependentDLLs" Type="Bool">true</Property>
 				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
 				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
 				<Property Name="Bld_excludeTypedefs" Type="Bool">true</Property>
@@ -255,10 +256,15 @@
 				<Property Name="Destination[8].destName" Type="Str">Help</Property>
 				<Property Name="Destination[8].path" Type="Path">../Built/NI_AB_PROJECTNAME/Page Help</Property>
 				<Property Name="Destination[8].preserveHierarchy" Type="Bool">true</Property>
-				<Property Name="DestinationCount" Type="Int">9</Property>
+				<Property Name="Destination[9].destName" Type="Str">Dependencies</Property>
+				<Property Name="Destination[9].path" Type="Path">../Built/NI_AB_PROJECTNAME/Dependencies</Property>
+				<Property Name="DestinationCount" Type="Int">10</Property>
+				<Property Name="Source[0].Container.applyDestination" Type="Bool">true</Property>
 				<Property Name="Source[0].Container.applyProperties" Type="Bool">true</Property>
 				<Property Name="Source[0].Container.applySaveSettings" Type="Bool">true</Property>
-				<Property Name="Source[0].itemID" Type="Str">{BE16B428-D6A4-4C54-B4A4-961D44EADFA8}</Property>
+				<Property Name="Source[0].Container.depDestIndex" Type="Int">9</Property>
+				<Property Name="Source[0].destinationIndex" Type="Int">9</Property>
+				<Property Name="Source[0].itemID" Type="Str">{1A957B66-825A-4D9D-8AF4-E07C911D03F1}</Property>
 				<Property Name="Source[0].properties[0].type" Type="Str">Allow debugging</Property>
 				<Property Name="Source[0].properties[0].value" Type="Bool">false</Property>
 				<Property Name="Source[0].properties[1].type" Type="Str">Remove front panel</Property>
