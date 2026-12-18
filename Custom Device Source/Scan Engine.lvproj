@@ -256,16 +256,13 @@
 				<Property Name="Destination[8].destName" Type="Str">Help</Property>
 				<Property Name="Destination[8].path" Type="Path">../Built/NI_AB_PROJECTNAME/Page Help</Property>
 				<Property Name="Destination[8].preserveHierarchy" Type="Bool">true</Property>
-				<Property Name="Destination[9].destName" Type="Str">Dependencies</Property>
-				<Property Name="Destination[9].path" Type="Path">../Built/NI_AB_PROJECTNAME/Dependencies</Property>
-				<Property Name="Destination[9].preserveHierarchy" Type="Bool">true</Property>
-				<Property Name="DestinationCount" Type="Int">10</Property>
+				<Property Name="DestinationCount" Type="Int">9</Property>
 				<Property Name="Source[0].Container.applyDestination" Type="Bool">true</Property>
 				<Property Name="Source[0].Container.applyProperties" Type="Bool">true</Property>
 				<Property Name="Source[0].Container.applySaveSettings" Type="Bool">true</Property>
-				<Property Name="Source[0].Container.depDestIndex" Type="Int">9</Property>
-				<Property Name="Source[0].destinationIndex" Type="Int">9</Property>
-				<Property Name="Source[0].itemID" Type="Str">{8D27BE81-8527-496D-B836-F5D0FE5B2C60}</Property>
+				<Property Name="Source[0].Container.depDestIndex" Type="Int">4</Property>
+				<Property Name="Source[0].destinationIndex" Type="Int">4</Property>
+				<Property Name="Source[0].itemID" Type="Str">{46B561E9-0A26-4638-9469-0B99B244C25D}</Property>
 				<Property Name="Source[0].properties[0].type" Type="Str">Allow debugging</Property>
 				<Property Name="Source[0].properties[0].value" Type="Bool">false</Property>
 				<Property Name="Source[0].properties[1].type" Type="Str">Remove front panel</Property>
