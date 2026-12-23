@@ -92,6 +92,10 @@ stages:
       buildOutputLocation: 'Built'
       archiveLocation: '\\nirvana\Measurements\VeriStandAddons\netcore\scan_engine_custom_device'
       repoName: 'niveristand-scan-engine-ethercat-custom-device'
+      linuxExportFolders:
+        - 'Scan Engine'
+      linuxExportXmlFiles:
+        'Scan Engine': 'Custom Device Scan Engine.xml'
 
       packages:
         - controlFileName: 'control'
