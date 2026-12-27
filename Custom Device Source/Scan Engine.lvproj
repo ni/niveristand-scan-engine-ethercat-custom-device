@@ -1,5 +1,5 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Project Type="Project" LVVersion="27002006">
+<Project Type="Project" LVVersion="27002007">
 	<Property Name="CCSymbols" Type="Str">Debugging,False;</Property>
 	<Property Name="NI.LV.All.SaveVersion" Type="Str">27.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
@@ -221,6 +221,7 @@
 			<Item Name="Write To Spreadsheet File (DBL).vi" Type="VI" URL="../../Includes/Modules.lvlibp/1abvi3w/vi.lib/Utility/file.llb/Write To Spreadsheet File (DBL).vi"/>
 		</Item>
 		<Item Name="Custom Device Scan Engine.xml" Type="Document" URL="../Custom Device Scan Engine.xml"/>
+		<Item Name="nNIBlueBus_nCrioFixed.dll" Type="Document" URL="../../../../../Windows/SysWOW64/nNIBlueBus_nCrioFixed.dll"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="Configuration Release" Type="Source Distribution">
@@ -262,7 +263,7 @@
 				<Property Name="Source[0].Container.applySaveSettings" Type="Bool">true</Property>
 				<Property Name="Source[0].Container.depDestIndex" Type="Int">4</Property>
 				<Property Name="Source[0].destinationIndex" Type="Int">4</Property>
-				<Property Name="Source[0].itemID" Type="Str">{46B561E9-0A26-4638-9469-0B99B244C25D}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{750F6231-1236-40EA-B8DA-AA56D8DD3B50}</Property>
 				<Property Name="Source[0].properties[0].type" Type="Str">Allow debugging</Property>
 				<Property Name="Source[0].properties[0].value" Type="Bool">false</Property>
 				<Property Name="Source[0].properties[1].type" Type="Str">Remove front panel</Property>
@@ -370,6 +371,9 @@
 				<Property Name="Source[24].itemID" Type="Ref">/My Computer/HTML Help Source</Property>
 				<Property Name="Source[24].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[24].type" Type="Str">Container</Property>
+				<Property Name="Source[25].destinationIndex" Type="Int">4</Property>
+				<Property Name="Source[25].itemID" Type="Ref">/My Computer/nNIBlueBus_nCrioFixed.dll</Property>
+				<Property Name="Source[25].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[3].Container.applyProperties" Type="Bool">true</Property>
 				<Property Name="Source[3].Container.applySaveSettings" Type="Bool">true</Property>
 				<Property Name="Source[3].destinationIndex" Type="Int">0</Property>
@@ -454,7 +458,7 @@
 				<Property Name="Source[9].properties[2].value" Type="Bool">true</Property>
 				<Property Name="Source[9].propertiesCount" Type="Int">3</Property>
 				<Property Name="Source[9].type" Type="Str">Container</Property>
-				<Property Name="SourceCount" Type="Int">25</Property>
+				<Property Name="SourceCount" Type="Int">26</Property>
 			</Item>
 			<Item Name="Configuration(Linux) Release" Type="Source Distribution">
 				<Property Name="Bld_buildCacheID" Type="Str">{28AB4271-A2EB-42D6-A455-06B152A96B36}</Property>
