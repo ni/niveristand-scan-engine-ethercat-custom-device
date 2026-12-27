@@ -221,7 +221,7 @@
 			<Item Name="Write To Spreadsheet File (DBL).vi" Type="VI" URL="../../Includes/Modules.lvlibp/1abvi3w/vi.lib/Utility/file.llb/Write To Spreadsheet File (DBL).vi"/>
 		</Item>
 		<Item Name="Custom Device Scan Engine.xml" Type="Document" URL="../Custom Device Scan Engine.xml"/>
-		<Item Name="nNIBlueBus_nCrioFixed.dll" Type="Document" URL="../../../../../Windows/SysWOW64/nNIBlueBus_nCrioFixed.dll"/>
+		<Item Name="nNIBlueBus_nCrioFixed.dll" Type="Document" URL="/c/Windows/SysWOW64/nNIBlueBus_nCrioFixed.dll"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="Configuration Release" Type="Source Distribution">
