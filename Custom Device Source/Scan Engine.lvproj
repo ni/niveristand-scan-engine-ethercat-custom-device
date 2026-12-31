@@ -1,5 +1,5 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Project Type="Project" LVVersion="27002006">
+<Project Type="Project" LVVersion="27002007">
 	<Property Name="CCSymbols" Type="Str">Debugging,False;</Property>
 	<Property Name="NI.LV.All.SaveVersion" Type="Str">27.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
@@ -68,6 +68,10 @@
 				</Item>
 				<Item Name="cRIO" Type="Folder">
 					<Item Name="cRIO System Tests.lvclass" Type="LVClass" URL="../Tests/cRIO System Tests/cRIO System Tests.lvclass"/>
+				</Item>
+				<Item Name="Shared" Type="Folder">
+					<Item Name="Reboot Active Target.vi" Type="VI" URL="../Tests/Shared/Reboot Active Target.vi"/>
+					<Item Name="Exchange Certificate.vi" Type="VI" URL="../Tests/Shared/Exchange Certificate.vi"/>
 				</Item>
 			</Item>
 			<Item Name="Unit" Type="Folder">

@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="System definition.xsd">
 	<MD5Checksum />
-	<Version Major="2017" Minor="0" Fix="1" Build="0" />
+	<Version Major="2020" Minor="0" Fix="0" Build="0" />
 	<Content>Definition</Content>
-	<Root Name="cRIO 9045 FPGA" TypeGUID="03D3BA22-1485-13A6-56BD17DA950CCD00">
+	<Root Name="cRIO 9045 FPGA" TypeGUID="03D3BA22-1485-13A6-56BD17DA950CCD00" Identifier="7d5134fe-365b-4b31-a4c3-c9cc68b66983">
 		<Description />
 		<Properties>
 			<Property Name="Name">
 				<String>cRIO 9045 FPGA</String>
 			</Property>
 			<Property Name="Version">
-				<String>1.0.0.21</String>
+				<String>1.0.0.22</String>
 			</Property>
 			<Property Name="Creator">
 				<String />
@@ -20,18 +20,18 @@
 			</Property>
 		</Properties>
 		<Errors />
-		<TargetSections Name="Targets" TypeGUID="eb379619-68d7-4d81-be90-c0bc511cdc10">
+		<TargetSections Name="Targets" TypeGUID="eb379619-68d7-4d81-be90-c0bc511cdc10" Identifier="83eed25a-9d13-4a1d-adaf-abd902712252">
 			<Description />
 			<Properties />
 			<Errors />
-			<Target Name="Controller" TypeGUID="775504BB-1485-13A6-56755DBF2C326980">
+			<Target Name="Controller" TypeGUID="775504BB-1485-13A6-56755DBF2C326980" Identifier="20ae97b3-2d54-4440-9f58-cf3e92678ef3">
 				<Description />
 				<Properties>
 					<Property Name="OS">
 						<String>Linux_x64</String>
 					</Property>
 					<Property Name="IP Address">
-						<String>10.0.70.46</String>
+						<String>10.152.130.229</String>
 					</Property>
 					<Property Name="Control Loop Processor">
 						<I32>-2</I32>
@@ -102,13 +102,19 @@
 					<Property Name="Timing Source Settings">
 						<U16>0</U16>
 					</Property>
+					<Property Name="Username">
+						<String />
+					</Property>
+					<Property Name="Password">
+						<String />
+					</Property>
 				</Properties>
 				<Errors />
-				<Section Name="Hardware" TypeGUID="775504AB-1485-13A6-560018C1F4E3EEE1">
+				<Section Name="Hardware" TypeGUID="775504AB-1485-13A6-560018C1F4E3EEE1" Identifier="776522bb-9a80-47ea-a69a-1ec363c85aa6">
 					<Description />
 					<Properties />
 					<Errors />
-					<Section Name="Chassis" TypeGUID="03D3BACD-1485-13A6-56E99D97B7543BAF">
+					<Section Name="Chassis" TypeGUID="03D3BACD-1485-13A6-56E99D97B7543BAF" Identifier="131ef6f2-5df6-44f7-8fef-3b57db878a0b">
 						<Description />
 						<Properties>
 							<Property Name="Master type">
@@ -116,27 +122,27 @@
 							</Property>
 						</Properties>
 						<Errors />
-						<Section Name="Timing and Sync" TypeGUID="03D3BAED-1485-13A6-56E20B50F6E06D94">
+						<Section Name="Timing and Sync" TypeGUID="03D3BAED-1485-13A6-56E20B50F6E06D94" Identifier="1d1ac086-d8f5-4dc9-8877-f0e34a4f6965">
 							<Description />
 							<Properties />
 							<Errors />
 						</Section>
-						<Section Name="DAQ" TypeGUID="77550612-1485-13A6-56570AB5032158E9">
+						<Section Name="DAQ" TypeGUID="77550612-1485-13A6-56570AB5032158E9" Identifier="365df5cc-849a-4704-b8a5-4e5b0a2b006b">
 							<Description />
 							<Properties />
 							<Errors />
-							<Section Name="Waveform Tasks" TypeGUID="1D6B8779-A957-42D1-B074-82153DB7FF44">
+							<Section Name="Waveform Tasks" TypeGUID="1D6B8779-A957-42D1-B074-82153DB7FF44" Identifier="9f17810e-2386-41ab-a9c8-219f6f95534a">
 								<Description />
 								<Properties />
 								<Errors />
 							</Section>
 						</Section>
-						<Section Name="FPGA" TypeGUID="03D3B659-1485-13A6-5652D8A07328ECB7">
+						<Section Name="FPGA" TypeGUID="03D3B659-1485-13A6-5652D8A07328ECB7" Identifier="e1fdbfdd-8637-49b1-8663-da0d6682b79c">
 							<Description />
 							<Properties />
 							<Errors />
 						</Section>
-						<Section Name="NI-XNET" TypeGUID="6b693e6d-67b1-40b8-8108-4a4cc3147721">
+						<Section Name="NI-XNET" TypeGUID="6b693e6d-67b1-40b8-8108-4a4cc3147721" Identifier="5fa2fafb-6dc3-44da-8021-e0d15ff52d26">
 							<Description />
 							<Properties>
 								<Property Name="CD Status">
@@ -148,25 +154,28 @@
 								<Property Name="Driver VI Exec Mode">
 									<U32>1</U32>
 								</Property>
+								<Property Name="user.CD.Version">
+									<U32>1</U32>
+								</Property>
 							</Properties>
 							<Errors />
-							<Section Name="CAN" TypeGUID="6c5bb91f-0da7-407d-aefc-acbe49c768df">
+							<Section Name="CAN" TypeGUID="6c5bb91f-0da7-407d-aefc-acbe49c768df" Identifier="f6a28f84-d503-48d3-954d-c6241fabc5c9">
 								<Description />
 								<Properties />
 								<Errors />
 							</Section>
-							<Section Name="FlexRay" TypeGUID="e33fae90-03f1-4f76-b2f1-6eb8fcac2676">
+							<Section Name="FlexRay" TypeGUID="e33fae90-03f1-4f76-b2f1-6eb8fcac2676" Identifier="f54bc9b1-3ba7-4432-a1ce-7d685cac1675">
 								<Description />
 								<Properties />
 								<Errors />
 							</Section>
-							<Section Name="LIN" TypeGUID="c9c30728-42cb-4dc3-b054-b80e7a54e833">
+							<Section Name="LIN" TypeGUID="c9c30728-42cb-4dc3-b054-b80e7a54e833" Identifier="aefbeaa2-6036-4b84-90c9-fdb192aa4552">
 								<Description />
 								<Properties />
 								<Errors />
 							</Section>
 						</Section>
-						<Section Name="Data Sharing" TypeGUID="d56f3ac1-7b2c-422c-9d11-fd9cc7abf2a5">
+						<Section Name="Data Sharing" TypeGUID="d56f3ac1-7b2c-422c-9d11-fd9cc7abf2a5" Identifier="97624b89-e5c0-4d6b-810b-2ba91d4fc534">
 							<Description />
 							<Properties>
 								<Property Name="CD Status">
@@ -176,17 +185,17 @@
 							<Errors />
 						</Section>
 					</Section>
-					<Section Name="SLSC" TypeGUID="3ea8ee87-daf4-4abc-a6e6-9c54a9452824">
+					<Section Name="SLSC" TypeGUID="3ea8ee87-daf4-4abc-a6e6-9c54a9452824" Identifier="d049c2b0-8063-4547-a1a5-fe71837ca81a">
 						<Description />
 						<Properties />
 						<Errors />
 					</Section>
 				</Section>
-				<Section Name="Custom Devices" TypeGUID="03D3BB79-1485-13A6-5605EB7AFD7405AC">
+				<Section Name="Custom Devices" TypeGUID="03D3BB79-1485-13A6-5605EB7AFD7405AC" Identifier="d6fce863-03d1-41ed-b5c7-2a82e3199a69">
 					<Description />
 					<Properties />
 					<Errors />
-					<Section Name="Scan Engine and EtherCAT" TypeGUID="A04A67D4-9B64-052B-A031-6B05377B9B10">
+					<Section Name="Scan Engine and EtherCAT" TypeGUID="A04A67D4-9B64-052B-A031-6B05377B9B10" Identifier="49093d12-7a5a-4b87-9295-18c57731e00d">
 						<Description />
 						<Properties>
 							<Property Name="CD Status">
@@ -202,7 +211,7 @@
 								<U16>1</U16>
 							</Property>
 							<Property Name="Driver VI Path_0">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\Linux_32_ARM\Scan Engine RT Driver.vi">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\Linux_32_ARM\Scan Engine RT Driver.vi">
 									<Version>4.4.1</Version>
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Scan Engine RT Driver.vi</RTDestination>
@@ -211,7 +220,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Driver VI Path_1">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\Linux_x64\Scan Engine RT Driver.vi">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\Linux_x64\Scan Engine RT Driver.vi">
 									<Version>4.4.1</Version>
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Scan Engine RT Driver.vi</RTDestination>
@@ -220,7 +229,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Driver VI Path_2">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\PharLap\Scan Engine RT Driver.vi">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\PharLap\Scan Engine RT Driver.vi">
 									<Version>4.4.1</Version>
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Scan Engine RT Driver.vi</RTDestination>
@@ -229,7 +238,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Timing Source Init VI_0">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\Linux_32_ARM\Scan Engine Timing Source.vi">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\Linux_32_ARM\Scan Engine Timing Source.vi">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Scan Engine Timing Source.vi</RTDestination>
@@ -238,7 +247,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Timing Source Init VI_1">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\Linux_x64\Scan Engine Timing Source.vi">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\Linux_x64\Scan Engine Timing Source.vi">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Scan Engine Timing Source.vi</RTDestination>
@@ -247,7 +256,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Timing Source Init VI_2">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\PharLap\Scan Engine Timing Source.vi">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\PharLap\Scan Engine Timing Source.vi">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Scan Engine Timing Source.vi</RTDestination>
@@ -256,7 +265,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Timing Source Init VI_3">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\PharLap\Scan Engine Timing Source.vi">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\PharLap\Scan Engine Timing Source.vi">
 									<Version />
 									<ForceDownload>true</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Scan Engine Timing Source.vi</RTDestination>
@@ -265,7 +274,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Dependency_1">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\PharLap\Scan Engine - RT.llb">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\PharLap\Scan Engine - RT.llb">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Scan Engine - RT.llb</RTDestination>
@@ -274,7 +283,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Dependency_2">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\Linux_x64\Scan Engine - RT.llb">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\Linux_x64\Scan Engine - RT.llb">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Scan Engine - RT.llb</RTDestination>
@@ -283,7 +292,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Dependency_3">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\Linux_32_ARM\Scan Engine - RT.llb">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\Linux_32_ARM\Scan Engine - RT.llb">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Scan Engine - RT.llb</RTDestination>
@@ -292,7 +301,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Dependency_4">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\PharLap\Modules.lvlibp">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\PharLap\Modules.lvlibp">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Modules.lvlibp</RTDestination>
@@ -301,7 +310,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Dependency_5">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\Linux_x64\Modules.lvlibp">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\Linux_x64\Modules.lvlibp">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Modules.lvlibp</RTDestination>
@@ -310,7 +319,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Dependency_6">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\Linux_32_ARM\Modules.lvlibp">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\Linux_32_ARM\Modules.lvlibp">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Modules.lvlibp</RTDestination>
@@ -319,7 +328,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Dependency_7">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\PharLap\FXP.llb">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\PharLap\FXP.llb">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\FXP.llb</RTDestination>
@@ -328,7 +337,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Dependency_8">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\Linux_x64\FXP.llb">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\Linux_x64\FXP.llb">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\FXP.llb</RTDestination>
@@ -337,7 +346,7 @@
 								</DependentFile>
 							</Property>
 							<Property Name="Dependency_9">
-								<DependentFile Type="To Common Doc Dir" Path="Custom Devices\Scan Engine\Linux_32_ARM\FXP.llb">
+								<DependentFile Type="To Addons Dir" Path="Custom Devices\Scan Engine\Linux_32_ARM\FXP.llb">
 									<Version />
 									<ForceDownload>false</ForceDownload>
 									<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\FXP.llb</RTDestination>
@@ -347,11 +356,11 @@
 							</Property>
 						</Properties>
 						<Errors />
-						<Section Name="Status" TypeGUID="03D3BB89-1485-13A6-56005DE6430FF8B7">
+						<Section Name="Status" TypeGUID="03D3BB89-1485-13A6-56005DE6430FF8B7" Identifier="e3effa0f-eb3f-4365-922e-8f33a4989130">
 							<Description />
 							<Properties />
 							<Errors />
-							<Channel Name="Scan Mode State" TypeGUID="03D3BB99-1485-13A6-561D1F898F032919" RowDim="1" ColDim="1" Units="" BitFields="1">
+							<Channel Name="Scan Mode State" TypeGUID="03D3BB99-1485-13A6-561D1F898F032919" Identifier="1184384a-9c35-4bed-acea-3aedc9273edc" RowDim="1" ColDim="1" Units="" BitFields="1">
 								<Description />
 								<Properties />
 								<Errors />
@@ -359,7 +368,7 @@
 									<Elem>0</Elem>
 								</DefaultValue>
 							</Channel>
-							<Channel Name="Async Loop Duration" TypeGUID="03D3BB99-1485-13A6-561D1F898F032919" RowDim="1" ColDim="1" Units="us" BitFields="1">
+							<Channel Name="Async Loop Duration" TypeGUID="03D3BB99-1485-13A6-561D1F898F032919" Identifier="af02c80e-d4a5-41bf-b349-f820a252c548" RowDim="1" ColDim="1" Units="us" BitFields="1">
 								<Description />
 								<Properties />
 								<Errors />
@@ -367,7 +376,7 @@
 									<Elem>0</Elem>
 								</DefaultValue>
 							</Channel>
-							<Channel Name="Async Loop Late Count" TypeGUID="03D3BB99-1485-13A6-561D1F898F032919" RowDim="1" ColDim="1" Units="" BitFields="1">
+							<Channel Name="Async Loop Late Count" TypeGUID="03D3BB99-1485-13A6-561D1F898F032919" Identifier="9fb1860e-9ae9-413c-926f-3540753b0407" RowDim="1" ColDim="1" Units="" BitFields="1">
 								<Description />
 								<Properties />
 								<Errors />
@@ -375,7 +384,7 @@
 									<Elem>0</Elem>
 								</DefaultValue>
 							</Channel>
-							<Channel Name="EtherCAT Scan Late Count" TypeGUID="03D3BB99-1485-13A6-561D1F898F032919" RowDim="1" ColDim="1" Units="" BitFields="1">
+							<Channel Name="EtherCAT Scan Late Count" TypeGUID="03D3BB99-1485-13A6-561D1F898F032919" Identifier="f7ca7607-abc8-4b86-8cb6-fb473f4882f9" RowDim="1" ColDim="1" Units="" BitFields="1">
 								<Description />
 								<Properties />
 								<Errors />
@@ -384,11 +393,11 @@
 								</DefaultValue>
 							</Channel>
 						</Section>
-						<Section Name="Command" TypeGUID="03D3BB89-1485-13A6-56005DE6430FF8B7">
+						<Section Name="Command" TypeGUID="03D3BB89-1485-13A6-56005DE6430FF8B7" Identifier="97e35e64-f8e3-437f-a69d-9fd61d868ac8">
 							<Description />
 							<Properties />
 							<Errors />
-							<Channel Name="Reconfigure EtherCAT Modules" TypeGUID="03D3BB99-1485-13A6-561D1F898F032919" RowDim="1" ColDim="1" Units="" BitFields="3">
+							<Channel Name="Reconfigure EtherCAT Modules" TypeGUID="03D3BB99-1485-13A6-561D1F898F032919" Identifier="5eb2a5f9-0e8e-4e92-9cbc-b6a1dd1b0818" RowDim="1" ColDim="1" Units="" BitFields="3">
 								<Description />
 								<Properties />
 								<Errors />
@@ -397,7 +406,7 @@
 								</DefaultValue>
 							</Channel>
 						</Section>
-						<Section Name="Local Chassis" TypeGUID="E829C44F-D204-78F7-F536-2C86E8FAC5FB">
+						<Section Name="Local Chassis" TypeGUID="E829C44F-D204-78F7-F536-2C86E8FAC5FB" Identifier="038ca41f-c478-4821-bfd1-ca6d87813f76">
 							<Description />
 							<Properties>
 								<Property Name="user.CD.# Slots">
@@ -408,7 +417,7 @@
 								</Property>
 							</Properties>
 							<Errors />
-							<Section Name="Slot1 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815">
+							<Section Name="Slot1 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815" Identifier="2ccd1549-be09-4b7b-8155-258f8b9e9b3f">
 								<Description />
 								<Properties>
 									<Property Name="user.CD.Module Class">
@@ -417,7 +426,7 @@
 								</Properties>
 								<Errors />
 							</Section>
-							<Section Name="Slot2 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815">
+							<Section Name="Slot2 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815" Identifier="090e37df-5743-4fdc-8e83-51557ac3be1f">
 								<Description />
 								<Properties>
 									<Property Name="user.CD.Module Class">
@@ -426,7 +435,7 @@
 								</Properties>
 								<Errors />
 							</Section>
-							<Section Name="Slot3 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815">
+							<Section Name="Slot3 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815" Identifier="2f914441-5929-42ae-98fc-abe25c439dd3">
 								<Description />
 								<Properties>
 									<Property Name="user.CD.Module Class">
@@ -435,7 +444,7 @@
 								</Properties>
 								<Errors />
 							</Section>
-							<Section Name="Slot4 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815">
+							<Section Name="Slot4 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815" Identifier="07605aa1-4dd3-48ab-af4f-0aa7692a46a7">
 								<Description />
 								<Properties>
 									<Property Name="user.CD.Module Class">
@@ -444,7 +453,7 @@
 								</Properties>
 								<Errors />
 							</Section>
-							<Section Name="Slot5 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815">
+							<Section Name="Slot5 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815" Identifier="5d3ec748-40e7-4c53-a462-4d7b80734d49">
 								<Description />
 								<Properties>
 									<Property Name="user.CD.Module Class">
@@ -453,7 +462,7 @@
 								</Properties>
 								<Errors />
 							</Section>
-							<Section Name="Slot6 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815">
+							<Section Name="Slot6 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815" Identifier="6105dfba-0e1e-40d5-a6a3-14c20e866d76">
 								<Description />
 								<Properties>
 									<Property Name="user.CD.Module Class">
@@ -465,7 +474,7 @@
 								</Properties>
 								<Errors />
 							</Section>
-							<Section Name="Slot7 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815">
+							<Section Name="Slot7 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815" Identifier="3b92bf1a-31cf-4c89-9990-97301e890e27">
 								<Description />
 								<Properties>
 									<Property Name="user.CD.Module Class">
@@ -477,7 +486,7 @@
 								</Properties>
 								<Errors />
 							</Section>
-							<Section Name="Slot8 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815">
+							<Section Name="Slot8 (Unavailable)" TypeGUID="C37AE504-7B62-8355-1600-C9D1A9C81815" Identifier="fa63fcb3-7d53-42dc-8f3b-59f1a68a2ee5">
 								<Description />
 								<Properties>
 									<Property Name="user.CD.Module Class">
@@ -489,7 +498,7 @@
 								</Properties>
 								<Errors />
 							</Section>
-							<Section Name="User Variables" TypeGUID="0244C2CA-486B-E148-C1E2-82323B844A49">
+							<Section Name="User Variables" TypeGUID="0244C2CA-486B-E148-C1E2-82323B844A49" Identifier="1fabfd32-5391-4cac-a01f-41500d28a025">
 								<Description>A NI-9144 EtherCAT chassis can run a custom FPGA personality created with LabVIEW FPGA. After downloading the FPGA personality to the NI-9144 chassis, use this page to import the user variables of the custom personality to NI VeriStand.
 
 User variable types supported include:
@@ -513,18 +522,18 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 										<DependentFile Type="Relative" Path="crio9045fpga.lvbitx">
 											<Version />
 											<ForceDownload>false</ForceDownload>
-											<RTDestination>/c/ni-rt/NIVeriStand/Custom Devices/Scan Engine/Bitfiles/crio9045fpga.lvbitx</RTDestination>
+											<RTDestination>c:\ni-rt\NIVeriStand\Custom Devices\Scan Engine\Bitfiles\crio9045fpga.lvbitx</RTDestination>
 											<SupportedTarget>All</SupportedTarget>
 											<MD5>145db1f470aa2fa22f7da6d29ac44ce2</MD5>
 										</DependentFile>
 									</Property>
 								</Properties>
 								<Errors />
-								<Section Name="To FPGA" TypeGUID="03D3BB89-1485-13A6-56005DE6430FF8B7">
+								<Section Name="To FPGA" TypeGUID="03D3BB89-1485-13A6-56005DE6430FF8B7" Identifier="33516bd9-61f5-4190-a7c3-e5e8b7e69fbc">
 									<Description />
 									<Properties />
 									<Errors />
-									<Channel Name="Mod7 DIO0" TypeGUID="21A3511E-B5B7-DAD1-9B8C-1391802D6061" RowDim="1" ColDim="1" Units="" BitFields="15">
+									<Channel Name="Mod7 DIO0" TypeGUID="21A3511E-B5B7-DAD1-9B8C-1391802D6061" Identifier="bfa52314-42c3-4d06-87d2-eea860b1f5fe" RowDim="1" ColDim="1" Units="" BitFields="15">
 										<Description />
 										<Properties>
 											<Property Name="user.CD.Data Type">
@@ -545,7 +554,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 											<Elem>0</Elem>
 										</DefaultValue>
 									</Channel>
-									<Channel Name="Mod7 DIO1" TypeGUID="21A3511E-B5B7-DAD1-9B8C-1391802D6061" RowDim="1" ColDim="1" Units="" BitFields="15">
+									<Channel Name="Mod7 DIO1" TypeGUID="21A3511E-B5B7-DAD1-9B8C-1391802D6061" Identifier="19397f23-9795-427c-b171-64acccb97db7" RowDim="1" ColDim="1" Units="" BitFields="15">
 										<Description />
 										<Properties>
 											<Property Name="user.CD.Data Type">
@@ -566,7 +575,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 											<Elem>0</Elem>
 										</DefaultValue>
 									</Channel>
-									<Channel Name="Mod7 DIO2" TypeGUID="21A3511E-B5B7-DAD1-9B8C-1391802D6061" RowDim="1" ColDim="1" Units="" BitFields="15">
+									<Channel Name="Mod7 DIO2" TypeGUID="21A3511E-B5B7-DAD1-9B8C-1391802D6061" Identifier="c1311b40-a906-4046-ba91-b4322f988935" RowDim="1" ColDim="1" Units="" BitFields="15">
 										<Description />
 										<Properties>
 											<Property Name="user.CD.Data Type">
@@ -587,7 +596,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 											<Elem>0</Elem>
 										</DefaultValue>
 									</Channel>
-									<Channel Name="Mod7 DIO3" TypeGUID="21A3511E-B5B7-DAD1-9B8C-1391802D6061" RowDim="1" ColDim="1" Units="" BitFields="15">
+									<Channel Name="Mod7 DIO3" TypeGUID="21A3511E-B5B7-DAD1-9B8C-1391802D6061" Identifier="17048379-e95c-4a43-928e-0d896e1f665e" RowDim="1" ColDim="1" Units="" BitFields="15">
 										<Description />
 										<Properties>
 											<Property Name="user.CD.Data Type">
@@ -609,11 +618,11 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 										</DefaultValue>
 									</Channel>
 								</Section>
-								<Section Name="From FPGA" TypeGUID="03D3BB89-1485-13A6-56005DE6430FF8B7">
+								<Section Name="From FPGA" TypeGUID="03D3BB89-1485-13A6-56005DE6430FF8B7" Identifier="ed13e55c-3753-412d-b547-5a2808e3e0f5">
 									<Description />
 									<Properties />
 									<Errors />
-									<Channel Name="Mod6 DIO0" TypeGUID="B0022617-ACA6-3A27-F901-F70AB50C6C00" RowDim="1" ColDim="1" Units="" BitFields="13">
+									<Channel Name="Mod6 DIO0" TypeGUID="B0022617-ACA6-3A27-F901-F70AB50C6C00" Identifier="18976425-2d20-43ca-a377-d2d6b9991949" RowDim="1" ColDim="1" Units="" BitFields="13">
 										<Description />
 										<Properties>
 											<Property Name="user.CD.Data Type">
@@ -634,7 +643,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 											<Elem>0</Elem>
 										</DefaultValue>
 									</Channel>
-									<Channel Name="Mod6 DIO1" TypeGUID="B0022617-ACA6-3A27-F901-F70AB50C6C00" RowDim="1" ColDim="1" Units="" BitFields="13">
+									<Channel Name="Mod6 DIO1" TypeGUID="B0022617-ACA6-3A27-F901-F70AB50C6C00" Identifier="c102e816-3db2-48af-b103-214ac7c8055d" RowDim="1" ColDim="1" Units="" BitFields="13">
 										<Description />
 										<Properties>
 											<Property Name="user.CD.Data Type">
@@ -655,7 +664,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 											<Elem>0</Elem>
 										</DefaultValue>
 									</Channel>
-									<Channel Name="Mod6 DIO2" TypeGUID="B0022617-ACA6-3A27-F901-F70AB50C6C00" RowDim="1" ColDim="1" Units="" BitFields="13">
+									<Channel Name="Mod6 DIO2" TypeGUID="B0022617-ACA6-3A27-F901-F70AB50C6C00" Identifier="8a98216b-f8e6-43f9-b9bb-00028c8a0294" RowDim="1" ColDim="1" Units="" BitFields="13">
 										<Description />
 										<Properties>
 											<Property Name="user.CD.Data Type">
@@ -676,7 +685,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 											<Elem>0</Elem>
 										</DefaultValue>
 									</Channel>
-									<Channel Name="Mod6 DIO3" TypeGUID="B0022617-ACA6-3A27-F901-F70AB50C6C00" RowDim="1" ColDim="1" Units="" BitFields="13">
+									<Channel Name="Mod6 DIO3" TypeGUID="B0022617-ACA6-3A27-F901-F70AB50C6C00" Identifier="08f79805-59cc-43a9-a976-6456ed3ce319" RowDim="1" ColDim="1" Units="" BitFields="13">
 										<Description />
 										<Properties>
 											<Property Name="user.CD.Data Type">
@@ -702,7 +711,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 						</Section>
 					</Section>
 				</Section>
-				<Section Name="Simulation Models" TypeGUID="03D3B937-1485-13A6-5600F2871E269F9A">
+				<Section Name="Simulation Models" TypeGUID="03D3B937-1485-13A6-5600F2871E269F9A" Identifier="17a37b27-6420-4a13-bd81-a3bc71718bba">
 					<Description />
 					<Properties>
 						<Property Name="ParameterAccess">
@@ -710,28 +719,28 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 						</Property>
 					</Properties>
 					<Errors />
-					<Section Name="Models" TypeGUID="03D3B976-1485-13A6-5604255F981010CE">
+					<Section Name="Models" TypeGUID="03D3B976-1485-13A6-5604255F981010CE" Identifier="6134a8d4-7825-464c-b677-a934608cf0e8">
 						<Description />
 						<Properties />
 						<Errors />
 					</Section>
-					<Section Name="Execution Order" TypeGUID="03D3B966-1485-13A6-569CFF8A449BF90A">
+					<Section Name="Execution Order" TypeGUID="03D3B966-1485-13A6-569CFF8A449BF90A" Identifier="88be2449-3fb4-429d-a0d7-0f9580cc64e8">
 						<Description />
 						<Properties />
 						<Errors />
 					</Section>
 				</Section>
-				<Section Name="User Channels" TypeGUID="03D3B6B7-1485-13A6-567BE1E1E0DF999A">
+				<Section Name="User Channels" TypeGUID="03D3B6B7-1485-13A6-567BE1E1E0DF999A" Identifier="9fd058be-8a2b-4600-8813-a802ad60a3a7">
 					<Description />
 					<Properties />
 					<Errors />
 				</Section>
-				<Section Name="Calculated Channels" TypeGUID="03D3B714-1485-13A6-56031C5F1CCB78A9">
+				<Section Name="Calculated Channels" TypeGUID="03D3B714-1485-13A6-56031C5F1CCB78A9" Identifier="d91dd06b-2e61-4eaf-bb06-4cacdc01fcf3">
 					<Description />
 					<Properties />
 					<Errors />
 				</Section>
-				<Section Name="Stimulus" TypeGUID="03D3B7FF-1485-13A6-56B2328F9511AC8B">
+				<Section Name="Stimulus" TypeGUID="03D3B7FF-1485-13A6-56B2328F9511AC8B" Identifier="051577e6-3f01-4973-ada4-0055f4f3e5be">
 					<Description />
 					<Properties>
 						<Property Name="Max Steps">
@@ -752,7 +761,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 					</Properties>
 					<Errors />
 				</Section>
-				<Section Name="Alarms" TypeGUID="03D3B782-1485-13A6-56F58B35B6CBA484">
+				<Section Name="Alarms" TypeGUID="03D3B782-1485-13A6-56F58B35B6CBA484" Identifier="8c607a47-90a0-48c0-9552-856a64f3afde">
 					<Description />
 					<Properties>
 						<Property Name="Alarm Rate">
@@ -761,12 +770,12 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 					</Properties>
 					<Errors />
 				</Section>
-				<Section Name="Procedures" TypeGUID="03D3B7B1-1485-13A6-56649C7783203F22">
+				<Section Name="Procedures" TypeGUID="03D3B7B1-1485-13A6-56649C7783203F22" Identifier="1276921a-ac50-4356-85bf-ad6d46c163e1">
 					<Description />
 					<Properties />
 					<Errors />
 				</Section>
-				<Section Name="XNET Databases" TypeGUID="def5630b-577f-4ae9-9682-5f8ee445ee21">
+				<Section Name="XNET Databases" TypeGUID="def5630b-577f-4ae9-9682-5f8ee445ee21" Identifier="702c1b43-5e58-457c-be94-c1b2d14479cd">
 					<Description />
 					<Properties>
 						<Property Name="CD Status">
@@ -775,11 +784,11 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 					</Properties>
 					<Errors />
 				</Section>
-				<Section Name="System Channels" TypeGUID="03D3B753-1485-13A6-56B10ED0820CF410">
+				<Section Name="System Channels" TypeGUID="03D3B753-1485-13A6-56B10ED0820CF410" Identifier="94529f1b-3fed-4993-bf09-c63c761d397f">
 					<Description />
 					<Properties />
 					<Errors />
-					<Channel Name="Actual Loop Rate" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="Hz" BitFields="1">
+					<Channel Name="Actual Loop Rate" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="5257ee79-9eca-4d85-a58e-a0df3ec124a2" RowDim="1" ColDim="1" Units="Hz" BitFields="1">
 						<Description>The execution rate of the Primary Control Loop</Description>
 						<Properties />
 						<Errors />
@@ -787,7 +796,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Command Index" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="3">
+					<Channel Name="Command Index" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="dc598b18-673f-4634-9db5-ef95228eb690" RowDim="1" ColDim="1" Units="" BitFields="3">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -795,7 +804,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>-1</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Command Rate" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Command Rate" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="8260462f-b9b5-4779-ab1b-7015be18dd82" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The decimation of the Data Processing Loop</Description>
 						<Properties />
 						<Errors />
@@ -803,7 +812,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Time" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="sec" BitFields="1">
+					<Channel Name="System Time" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="ac019b84-59a9-44e2-a264-003873b45c32" RowDim="1" ColDim="1" Units="sec" BitFields="1">
 						<Description>The relative system time of the VeriStand Engine according to the iteration count and Delta T of the Primary Control Loop</Description>
 						<Properties />
 						<Errors />
@@ -811,7 +820,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Alarm Rate" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="Alarm Rate" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="3f13148f-1e14-42f8-a691-70a1c7edf77e" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -819,7 +828,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="DAQ Error" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="Error Code" BitFields="3">
+					<Channel Name="DAQ Error" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="6ccfcd21-f138-454d-8ce1-3f91a73f35e2" RowDim="1" ColDim="1" Units="Error Code" BitFields="3">
 						<Description>The last reported error code from a DAQmx function call. The value zero indicates no error has occurred.</Description>
 						<Properties />
 						<Errors />
@@ -827,7 +836,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Delta T" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="sec" BitFields="1">
+					<Channel Name="Delta T" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="a1f02f7d-3767-4dcd-9b89-0a518e101cbd" RowDim="1" ColDim="1" Units="sec" BitFields="1">
 						<Description>The period in seconds of the Primary Control Loop</Description>
 						<Properties />
 						<Errors />
@@ -835,7 +844,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Compiler Error" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="Compiler Error" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="a0f1a2a1-fefd-44d3-ab4d-f033b6a9bee8" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -843,7 +852,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Stack Index 1" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Stack Index 1" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="cd2a63f9-f1f5-4ae1-a0cd-69731d9b187f" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -851,7 +860,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>-1</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Stack Index 2" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Stack Index 2" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="88031089-c24e-41c8-a47f-5d828d31a30f" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -859,7 +868,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>-1</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Stack Index 3" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Stack Index 3" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="ea79fb4a-48b1-42b9-94aa-7d71277392a9" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -867,7 +876,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>-1</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Resume Flag" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="Resume Flag" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="8256cb04-0189-4913-8da3-132c8536e455" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -875,7 +884,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Stack Index 4" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Stack Index 4" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="b9927a73-326d-4e4a-a10a-b4000524b5aa" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -883,7 +892,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>-1</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Stack Index 5" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Stack Index 5" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="c980e67c-f47e-4444-b3cc-ae2cba343b3c" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -891,7 +900,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>-1</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Stack Index 6" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Stack Index 6" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="ac48b40a-03fd-457d-adc7-69bcf396baa5" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -899,7 +908,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>-1</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Tripped Low Alarm" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="ID" BitFields="1">
+					<Channel Name="Tripped Low Alarm" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="9474895b-6211-4eaf-86df-4e8ffd7af86f" RowDim="1" ColDim="1" Units="ID" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -907,7 +916,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Tripped Medium Alarm" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="ID" BitFields="1">
+					<Channel Name="Tripped Medium Alarm" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="5fcee357-8cff-4ce8-b070-f703a8f268af" RowDim="1" ColDim="1" Units="ID" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -915,7 +924,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Tripped High Alarm" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="ID" BitFields="1">
+					<Channel Name="Tripped High Alarm" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="4dead23b-011a-4052-be59-fd9b7cd8a862" RowDim="1" ColDim="1" Units="ID" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -923,7 +932,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Tripped Low Value" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="EUs" BitFields="1">
+					<Channel Name="Tripped Low Value" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="652e0e76-c8cb-471c-b0ff-be5a52b7bfba" RowDim="1" ColDim="1" Units="EUs" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -931,7 +940,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Tripped Medium Value" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="EUs" BitFields="1">
+					<Channel Name="Tripped Medium Value" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="9b13463f-db7a-48a1-9b1f-f6c259e85750" RowDim="1" ColDim="1" Units="EUs" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -939,7 +948,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Tripped High Value" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="EUs" BitFields="1">
+					<Channel Name="Tripped High Value" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="1ba6090c-5f90-4846-bdd5-9c5d56b694cd" RowDim="1" ColDim="1" Units="EUs" BitFields="1">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -947,7 +956,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="RT Engine Build" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="RT Engine Build" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="153a663c-2ed4-440a-a13b-1c06c19135a2" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>A value representing the build number of the NI VeriStand Engine</Description>
 						<Properties />
 						<Errors />
@@ -955,7 +964,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="HP Loop Duration" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="nsec" BitFields="1">
+					<Channel Name="HP Loop Duration" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="6ebdf409-bd0e-41bd-81ee-a3028f23cc42" RowDim="1" ColDim="1" Units="nsec" BitFields="1">
 						<Description>The duration of the Primary Control Loop in nanoseconds</Description>
 						<Properties />
 						<Errors />
@@ -963,7 +972,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="LP Loop Duration" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="nsec" BitFields="1">
+					<Channel Name="LP Loop Duration" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="59d52be8-fd71-4171-adb9-51360701c885" RowDim="1" ColDim="1" Units="nsec" BitFields="1">
 						<Description>The duration of the Data Processing Loop in nanoseconds</Description>
 						<Properties />
 						<Errors />
@@ -971,7 +980,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Command" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="Enum" BitFields="3">
+					<Channel Name="System Command" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="4146a86c-5574-4b79-ba4b-d8b68488fba7" RowDim="1" ColDim="1" Units="Enum" BitFields="3">
 						<Description>Internally commands the RT system with the following numeric values:
 
 0: None
@@ -1005,7 +1014,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Streamed Channel Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Streamed Channel Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="66095cf7-df94-429a-a3cd-7a23e4f8bd80" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of channels that the VeriStand Engine is currently streaming to the host</Description>
 						<Properties />
 						<Errors />
@@ -1013,7 +1022,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Max Streamed Channels" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Max Streamed Channels" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="4268921b-cdae-4ab8-a0eb-f627c20c27df" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The maximum number of channels that the VeriStand Engine can stream to the host</Description>
 						<Properties />
 						<Errors />
@@ -1021,7 +1030,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Model Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Model Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="03af2abb-0263-4448-b121-7a183c19c54c" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of times the models have not completed their execution in time</Description>
 						<Properties />
 						<Errors />
@@ -1029,7 +1038,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Clients" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="Clients" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="4586f0e5-1d04-43cf-8c83-dab1ec33f1f3" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1037,7 +1046,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Maximum GENs" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Maximum GENs" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="078e17c1-dbb3-4e0d-9518-7df263f899bb" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of stimulus profile generators instantiated by the system</Description>
 						<Properties />
 						<Errors />
@@ -1045,7 +1054,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Generator Engine State" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="Enum" BitFields="3">
+					<Channel Name="Generator Engine State" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="d6f49164-4174-449f-8a45-821ba623d273" RowDim="1" ColDim="1" Units="Enum" BitFields="3">
 						<Description>The current state of the stimulus profile generator engine
 
 0: Idle
@@ -1075,7 +1084,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Watchdog Timer" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="nsec" BitFields="1">
+					<Channel Name="Watchdog Timer" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="ee5353dd-7d74-4698-8092-9853c571b87e" RowDim="1" ColDim="1" Units="nsec" BitFields="1">
 						<Description>The amount of time in nanoseconds since the Watchdog Timer Loop last executed. The Watchdog Timer Loop is set to execute at a rate of 10Hz.</Description>
 						<Properties />
 						<Errors />
@@ -1083,7 +1092,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="HS TCP Overflow Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="HS TCP Overflow Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="e8a42a7d-5d1d-4547-9789-b5c2bf2913c2" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of times the streaming data gets overwritten.</Description>
 						<Properties />
 						<Errors />
@@ -1091,7 +1100,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Host IP" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Host IP" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="46761c04-e4b7-494f-9dc5-b32419ca2cae" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The 32-bit integer IP Address of the connected host. A zero value indicates no host is connected to the VeriStand Engine.</Description>
 						<Properties />
 						<Errors />
@@ -1099,7 +1108,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Trace Enabled Flag" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="3">
+					<Channel Name="Trace Enabled Flag" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="6314a36e-a398-4654-a60d-4c8b45b76186" RowDim="1" ColDim="1" Units="" BitFields="3">
 						<Description>Specifies whether execution tracing is currently active on the RT Target.  Set to 1 to start tracing.  Set to 0 to stop tracing and send result to host (if no host is present it is logged to disk).  Set to -1 to stop tracing and write result to disk.</Description>
 						<Properties>
 							<Property Name="Value Table">
@@ -1121,7 +1130,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Detailed Tracing Flag" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="3">
+					<Channel Name="Detailed Tracing Flag" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="6faddbdf-91c6-483c-93f7-a1e4c15f86a9" RowDim="1" ColDim="1" Units="" BitFields="3">
 						<Description>Specifies whether detailed execution tracing is enabled on the RT Target.</Description>
 						<Properties />
 						<Errors />
@@ -1129,7 +1138,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>1</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="VI Tracing Flag" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="3">
+					<Channel Name="VI Tracing Flag" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="afaa93c1-7f6c-4fe6-8fc4-d2b08ac7a5f0" RowDim="1" ColDim="1" Units="" BitFields="3">
 						<Description>Specifies whether VI execution tracing is enabled on the RT Target.</Description>
 						<Properties />
 						<Errors />
@@ -1137,7 +1146,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>1</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Trace Buffer Size" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="Bytes" BitFields="3">
+					<Channel Name="Trace Buffer Size" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="be451b79-fea7-4eca-a508-e0442678df6e" RowDim="1" ColDim="1" Units="Bytes" BitFields="3">
 						<Description>Specifies the size in bytes of the execution trace buffer on the RT Target.</Description>
 						<Properties />
 						<Errors />
@@ -1145,7 +1154,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>250000</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Thread Tracing Flag" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="3">
+					<Channel Name="Thread Tracing Flag" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="b4bcb1bc-4564-45b0-b56b-c58495c9a79d" RowDim="1" ColDim="1" Units="" BitFields="3">
 						<Description>Specifies whether thread execution tracing is enabled on the RT Target.</Description>
 						<Properties />
 						<Errors />
@@ -1153,7 +1162,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>1</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Absolute Time" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="sec" BitFields="1">
+					<Channel Name="Absolute Time" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="9c42efc6-1011-499f-92cf-40c3e75418ae" RowDim="1" ColDim="1" Units="sec" BitFields="1">
 						<Description>Returns the current date and time in seconds relative to 12:00 a.m., Friday, January 1, 1904, Universal Time [01-01-1904 00:00:00]. This value is coerced from a 128-bit value to double precision, which may impact resolution.</Description>
 						<Properties />
 						<Errors />
@@ -1161,7 +1170,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Time - Microseconds" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="usec" BitFields="1">
+					<Channel Name="System Time - Microseconds" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="a78573ff-3baa-4076-84fb-8412aa03af2b" RowDim="1" ColDim="1" Units="usec" BitFields="1">
 						<Description>The relative system time in microseconds of the VeriStand Engine according to the iteration count and Delta T of the Primary Control Loop</Description>
 						<Properties />
 						<Errors />
@@ -1169,7 +1178,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="ASAM XIL EESPort Trigger" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="3">
+					<Channel Name="ASAM XIL EESPort Trigger" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="b6223015-b5b9-4415-9fc5-a75eb5377ec9" RowDim="1" ColDim="1" Units="" BitFields="3">
 						<Description>Trigger the next EES Error Set from the EES Error Configuration.</Description>
 						<Properties />
 						<Errors />
@@ -1177,7 +1186,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="ASAM XIL EESPort Trigger Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="3">
+					<Channel Name="ASAM XIL EESPort Trigger Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="b901474f-9196-42e8-bb77-e3516c04f852" RowDim="1" ColDim="1" Units="" BitFields="3">
 						<Description>Count the number of EESPort Triggers.</Description>
 						<Properties />
 						<Errors />
@@ -1185,7 +1194,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 43" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 43" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="f4091d21-983a-417e-a9d2-34c2b000f9d3" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1193,7 +1202,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 44" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 44" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="98627e22-62f2-4b5d-a3c5-30f68e0993a6" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1201,7 +1210,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="PC Timing - Iterations" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="PC Timing - Iterations" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="01ed1b9f-ace3-4618-b31b-9f55ceec3e5c" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1209,7 +1218,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="PC Timing - Min Wait" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="PC Timing - Min Wait" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="777854eb-f3b2-48a8-8bca-14b96e78ab18" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1217,7 +1226,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="PC Timing - Actual Wait" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="PC Timing - Actual Wait" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="9d1049a1-4f00-416b-bfe8-610c7c5c0754" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1225,7 +1234,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Failure Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Failure Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="36989497-bd02-41e8-9e0a-85252c908c5b" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The failure count of current analysis settings</Description>
 						<Properties />
 						<Errors />
@@ -1233,7 +1242,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Analysis State" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Analysis State" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="2dc91885-788b-4711-9134-0e3132863167" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The state of the analysis sub-system on the RT execution host</Description>
 						<Properties />
 						<Errors />
@@ -1241,7 +1250,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="TCP Data Packet Loss" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="TCP Data Packet Loss" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="e4c2ceec-fa1c-47f0-b8b4-77818f84988f" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of times the VeriStand Engine fails to send a data packet to the host. A non-zero number can indicate data loss in logged data. The value is reset every time a Workspace connects to the VeriStand Engine.</Description>
 						<Properties />
 						<Errors />
@@ -1249,7 +1258,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="WPL Overflow Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="WPL Overflow Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="b69fdaab-e869-4de5-ad3a-6e19a4df14b9" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of times the waveform processing loop attempted to write to a waveform read session within the NI VeriStand engine and timed out.</Description>
 						<Properties />
 						<Errors />
@@ -1257,7 +1266,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="WPL TCP Overflow Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="WPL TCP Overflow Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="06589dd3-efd2-48ab-baf2-d3da090ae0fc" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of times the waveform processing loop attempted to write to the TCP loop (for a host waveform stream session) and timed out.</Description>
 						<Properties />
 						<Errors />
@@ -1265,7 +1274,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="WPL Error Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="WPL Error Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="db57e140-c0db-4cae-a454-8459cf701c6b" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of times the waveform processing loop encountered an error.</Description>
 						<Properties />
 						<Errors />
@@ -1273,7 +1282,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="WPL Error Code" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="WPL Error Code" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="de4be714-6a91-408d-825b-1fc9c8b92ba1" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The last error code encountered by the waveform processing loop.</Description>
 						<Properties />
 						<Errors />
@@ -1281,7 +1290,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Streamed Waveform Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Streamed Waveform Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="623ffd3a-50b3-4a88-b737-5bb10ff29433" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of waveforms that the VeriStand Engine is currently streaming to the host</Description>
 						<Properties />
 						<Errors />
@@ -1289,7 +1298,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Iteration" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Iteration" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="98397ac3-851d-4892-a6bf-9f9571e996e8" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The iteration count of the Primary Control Loop.</Description>
 						<Properties />
 						<Errors />
@@ -1297,7 +1306,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Last Late Iteration" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Last Late Iteration" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="a36db51f-4b85-4d45-ab51-d7f20d0e2419" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The iteration count of the Primary Control Loop that last recorded a late count. If the Primary Control Loop has not recorded a late count, this value is -1.</Description>
 						<Properties />
 						<Errors />
@@ -1305,7 +1314,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 58" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 58" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="bee21504-4bce-45bf-bf90-b15c66d048e2" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1313,7 +1322,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 59" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 59" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="83345578-5e8c-4313-928a-51afa7df9c6a" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1321,7 +1330,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Real-Time Sequence Command" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="3">
+					<Channel Name="Real-Time Sequence Command" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="49070d8a-9884-4c3d-b757-f0bf87e8272d" RowDim="1" ColDim="1" Units="" BitFields="3">
 						<Description>Internally commands the active real-time sequences with the following numeric values:
 
 0: None
@@ -1347,7 +1356,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Real-Time Sequence Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Real-Time Sequence Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="d3d1b6a2-9fc0-44dc-8b5f-80ec3d4c9f2d" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of real-time sequences currently running.</Description>
 						<Properties />
 						<Errors />
@@ -1355,7 +1364,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 62" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 62" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="b998e9e5-6cc6-48ae-8c16-af70d7774f34" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1363,7 +1372,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 63" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 63" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="c458f7d0-f676-4b97-a3ef-db3f1c762b12" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1371,7 +1380,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 64" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 64" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="1213839f-66b9-4f53-a15e-7b4ab0cb99f1" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1379,7 +1388,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 65" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 65" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="c6d4b958-8a33-4b90-a2de-ef004c3431e5" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1387,7 +1396,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 66" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 66" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="2814a02f-20a9-4c3b-a406-a7391f58c46f" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1395,7 +1404,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 67" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 67" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="955a19b0-60b0-418f-b313-ef88c3912bb9" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1403,7 +1412,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 68" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 68" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="021dac8f-b64b-4306-93bb-ce6e2b6465e9" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1411,7 +1420,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 69" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 69" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="31cd5c73-7ea7-4985-afad-108bf077fb66" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1419,7 +1428,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 70" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 70" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="2c174596-a74c-438c-b234-2a6a12522453" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1427,7 +1436,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 71" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 71" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="a7a32cdf-142d-4d31-ad05-9fe84b464176" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1435,7 +1444,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 72" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 72" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="384d0aa0-ffa6-4811-8e18-12a8bdbd06af" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1443,7 +1452,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 73" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 73" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="dca46f32-30d3-4805-ae85-f522893c46b0" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1451,7 +1460,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 74" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 74" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="9bd3c1c4-9fa6-4af5-ba8a-14021b1a0dd1" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1459,7 +1468,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 75" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 75" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="3e1fb29a-9aad-43e1-ad3b-8f28b1070d5c" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1467,7 +1476,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 76" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 76" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="ea3d798d-e5c2-45c8-b811-cf2a82e6a12a" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1475,7 +1484,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 77" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 77" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="5ae8b83c-668c-4138-9779-ea4af2b55d73" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1483,7 +1492,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 78" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 78" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="b60bedf9-5095-48b0-8025-ca541107b91f" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1491,7 +1500,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 79" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 79" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="308ad589-59b7-421e-823c-a22597f6d5c6" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1499,7 +1508,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 80" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 80" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="143cba73-6f5a-43e7-b39f-ead162b449c3" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1507,7 +1516,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 81" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 81" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="6ffbe386-c46e-48f5-b283-674d57c0f528" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1515,7 +1524,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 82" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 82" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="48ff9409-d67d-4a41-a203-023dbd3b3764" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1523,7 +1532,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 83" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 83" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="771ed26f-7ab6-43eb-941d-b3774a93fcf6" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1531,7 +1540,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 84" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 84" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="101318be-d026-40c8-a887-988e53457cdc" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1539,7 +1548,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 85" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 85" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="98000036-fe05-4bb4-bd9e-69bef035b8fb" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1547,7 +1556,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 86" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 86" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="79bc6737-7135-4376-96dd-11d242950b15" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1555,7 +1564,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 87" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 87" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="6fe0daeb-2faf-4eb6-ab10-8dbbd0828823" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1563,7 +1572,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 88" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 88" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="524b6a93-ad1b-49e1-a30c-cd390a7cbdc1" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1571,7 +1580,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 89" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 89" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="3ab0d0e4-a08b-4680-8bd7-a125f3d9889a" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1579,7 +1588,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 90" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 90" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="3b73de76-e534-413e-a8c2-602cddb28712" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1587,7 +1596,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="System Reserved 91" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="System Reserved 91" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="ffccf530-a538-4e9f-ad59-b5398efc5f19" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1595,7 +1604,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="AO1 Error" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="AO1 Error" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="d9a6becb-1962-493e-bbd3-e72a7bbebe35" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1603,7 +1612,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="HP Loop Wakeup Status" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="Enum" BitFields="1">
+					<Channel Name="HP Loop Wakeup Status" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="a0cbe23b-ae21-46c0-90a0-21b5d7ed7df6" RowDim="1" ColDim="1" Units="Enum" BitFields="1">
 						<Description>The wakeup status of the Primary Control Loop.
 
 0: Normal
@@ -1641,7 +1650,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="HD Free Space" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="0">
+					<Channel Name="HD Free Space" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="7e79ba85-05f8-4c00-8b0f-8647e3c0f6fc" RowDim="1" ColDim="1" Units="" BitFields="0">
 						<Description>Deprecated</Description>
 						<Properties />
 						<Errors />
@@ -1649,7 +1658,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="HP-LP Overwrite" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="HP-LP Overwrite" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="22addb72-ab87-4eec-9080-6ccfecbcb317" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of times the Primary Control Loop timed out writing channel data to the Data Processing Loop</Description>
 						<Properties />
 						<Errors />
@@ -1657,7 +1666,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="LP Data Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="LP Data Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="b61efa2d-09d1-42db-94b1-64d52bc75214" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of times the Data Processing Loop timed out writing channel data to the Communication Send Loop</Description>
 						<Properties />
 						<Errors />
@@ -1665,7 +1674,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="HP Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="HP Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="f470e012-3a43-48b5-9834-f06b2101d557" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of times the Primary Control Loop reported being late</Description>
 						<Properties />
 						<Errors />
@@ -1673,7 +1682,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="LP Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="LP Count" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="d44e87cf-8082-4166-a2e3-9d3b2b243af9" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The number of times the Data Processing Loop reported being late</Description>
 						<Properties />
 						<Errors />
@@ -1681,7 +1690,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 							<Elem>0</Elem>
 						</DefaultValue>
 					</Channel>
-					<Channel Name="Log Status" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" RowDim="1" ColDim="1" Units="" BitFields="1">
+					<Channel Name="Log Status" TypeGUID="03D3B762-1485-13A6-56F0D6D728909E23" Identifier="01901dba-15c1-44ef-8692-59f818360eaf" RowDim="1" ColDim="1" Units="" BitFields="1">
 						<Description>The state of the logging sub-system on the RT execution host</Description>
 						<Properties />
 						<Errors />
@@ -1692,7 +1701,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 				</Section>
 			</Target>
 		</TargetSections>
-		<Section Name="Aliases" TypeGUID="e11f4519-09e6-4fb0-99df-2967c4313d67">
+		<Section Name="Aliases" TypeGUID="e11f4519-09e6-4fb0-99df-2967c4313d67" Identifier="c26d8037-3d26-4863-b45f-aac7a56a60dd">
 			<Description />
 			<Properties>
 				<Property Name="DoNotAllowUnmappedAliases">
@@ -1701,17 +1710,17 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 			</Properties>
 			<Errors />
 		</Section>
-		<Section Name="Scales" TypeGUID="032c8aec-ce5b-6d40-06c5-5703bbc7ccee">
+		<Section Name="Scales" TypeGUID="032c8aec-ce5b-6d40-06c5-5703bbc7ccee" Identifier="8372e307-994e-452b-9e59-5d991e09d769">
 			<Description />
 			<Properties />
 			<Errors />
 		</Section>
-		<Section Name="System Mappings" TypeGUID="5691ea13-4544-497e-9bda-cf69dc707663">
+		<Section Name="System Mappings" TypeGUID="5691ea13-4544-497e-9bda-cf69dc707663" Identifier="bb84b02e-8a1d-4cb5-b1b1-f1f4cba6d8c1">
 			<Description />
 			<Properties />
 			<Errors />
 		</Section>
-		<Section Name="Data Sharing Network" TypeGUID="8288dbb9-8c87-4fda-9c66-acec90c46c03">
+		<Section Name="Data Sharing Network" TypeGUID="8288dbb9-8c87-4fda-9c66-acec90c46c03" Identifier="d02a0645-1087-44c4-a73e-b70323ad10f4">
 			<Description />
 			<Properties>
 				<Property Name="CD Status">
@@ -1723,7 +1732,7 @@ Note: The only supported FXP UDVs are those  with word lengths up to 32 bits, an
 			</Properties>
 			<Errors />
 		</Section>
-		<Section Name="System Initialization" TypeGUID="773b9311-3758-47fa-842f-b1c1960dabd0">
+		<Section Name="System Initialization" TypeGUID="773b9311-3758-47fa-842f-b1c1960dabd0" Identifier="bbb3d449-114b-4159-8185-b460a345992b">
 			<Description />
 			<Properties>
 				<Property Name="Auto Start">
