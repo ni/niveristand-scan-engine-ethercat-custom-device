@@ -74,3 +74,4 @@ Built/
 !nNIBlueBus_nCrioFixed.dll
 !nNIBlueBus_nCrioFixed_nRefnum.dll
 *.UserState
+.vscode
